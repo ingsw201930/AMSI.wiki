@@ -1,5 +1,6 @@
-* Kevin Stid Peláez Nimisica
-* Osorio
-*Sebastian Valderrama Urquijo
-*Sofia
-*Federico
+*                                                Kevin Stid Peláez Nimisica
+
+*                                                Osorio
+*                                                Sebastian Valderrama Urquijo
+*                                                Ángela Sofía Moreno Rodríguez
+*                                                Federico Torres Mojica
