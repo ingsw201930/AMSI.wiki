@@ -1,8 +1,20 @@
 *                                           Kevin Stid Peláez Nimisica
-![Kevin](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.49.50%20PM.jpeg)
+![Kevin](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.49.50%20PM.jpeg)              
+
+Soy estudiante de ingeniería de sistemas, octavo semestre, tengo 19 años. Tengo buenas habilidades en programación además de una buena abstracción, he trabajado en bases de datos y he trabajado con páginas web. 
 *                                           Osorio
 *                                           Sebastian Valderrama Urquijo
 *                                           Ángela Sofía Moreno Rodríguez
 ![Sofia](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.55.12%20PM.jpeg)
+
+Soy estudiante de ingeniería de sistemas de séptimo semestre, tengo 20 años. Tengo habilidades comunicativas, de liderazgo y trabajo en equipo.Se tres idiomas y veo borroso
+
+Rol: Lider
 *                                           Federico Torres Mojica
 ![Federico](https://github.com/ingsw201930/AMSI/blob/master/federico.jpg)
+
+Mi nombre es Federico, soy una persona muy alegre y optimista. Me caracteriza mi espíritu de liderazgo, me gusta trabajar en equipo y estoy dispuesto a darlo todo por aquellos que confían en mí. Soy una persona con muchos sueños. Quiero lograr lo que pocos han logrado, quiero tener la valentía de asumir riesgos que otros no serían capaces de asumir. Quiero llegar a las personas más necesitadas para ayudarlos a que logren superar sus dificultades. Quiero trabajar con personas jóvenes que se atrevan a asumir retos y a vivir la vida de un modo diferente.
+
+Rol: Control de Calidad/Programador
+
+Responsabilidad: Familiarizarme con la herramienta Ionic y Angular para empezar el proceso de construcción de software para amsi.
