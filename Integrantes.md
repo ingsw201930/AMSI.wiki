@@ -2,12 +2,14 @@
 ![Kevin](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.49.50%20PM.jpeg)              
 
 Soy estudiante de ingeniería de sistemas, octavo semestre, tengo 19 años. Tengo buenas habilidades en programación además de una buena abstracción, he trabajado en bases de datos y he trabajado con páginas web. 
-*                                           Osorio
+*                                           Juan Diego Osorio Hernández
+
+Ingeniero de sistemas, octavo semestre, tengo 22 años. Entre mis habilidades se destacan la capacidad comunicativa, la proactividad, creatividad y resolución de problemas y conflictos. Manejo básico de programación y de SAP y soy el documentador del equipo más perron del semestre. 
 *                                           Sebastian Valderrama Urquijo
 *                                           Ángela Sofía Moreno Rodríguez
 ![Sofia](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.55.12%20PM.jpeg)
 
-Soy estudiante de ingeniería de sistemas de séptimo semestre, tengo 20 años. Tengo habilidades comunicativas, de liderazgo y trabajo en equipo.Se tres idiomas y veo borroso
+Estudiante de ingeniería de sistemas, octavo semestre, tengo 20 años, tengo habilidades comunicativas y de liderazgo, con un sentido social muy amplio, voluntaria desde hace unos años, participo también activamente en actividades del mundo ciclístico y actividades con sentido social, sé 3 idiomas y soy la gerente del proyecto de software AMSI
 
 Rol: Lider
 *                                           Federico Torres Mojica
