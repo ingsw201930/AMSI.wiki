@@ -3,6 +3,7 @@
 
 Soy estudiante de ingeniería de sistemas, octavo semestre, tengo 19 años. Tengo buenas habilidades en programación además de una buena abstracción, he trabajado en bases de datos y he trabajado con páginas web. 
 *                                           Juan Diego Osorio Hernández
+![Osorio](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%209.32.04%20PM.jpeg)
 
 Ingeniero de sistemas, octavo semestre, tengo 22 años. Entre mis habilidades se destacan la capacidad comunicativa, la proactividad, creatividad y resolución de problemas y conflictos. Manejo básico de programación y de SAP y soy el documentador del equipo más perron del semestre. 
 *                                           Sebastian Valderrama Urquijo
