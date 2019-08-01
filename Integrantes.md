@@ -7,6 +7,9 @@ Soy estudiante de ingeniería de sistemas, octavo semestre, tengo 19 años. Teng
 
 Ingeniero de sistemas, octavo semestre, tengo 22 años. Entre mis habilidades se destacan la capacidad comunicativa, la proactividad, creatividad y resolución de problemas y conflictos. Manejo básico de programación y de SAP y soy el documentador del equipo más perron del semestre. 
 *                                           Sebastian Valderrama Urquijo
+![Sebastian](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-30%20at%209.26.49%20AM%20(1).jpeg)
+
+
 *                                           Ángela Sofía Moreno Rodríguez
 ![Sofia](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.55.12%20PM.jpeg)
 
