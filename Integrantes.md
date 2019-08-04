@@ -5,11 +5,11 @@ Soy estudiante de ingeniería de sistemas, octavo semestre, tengo 19 años. Teng
 *                                           Juan Diego Osorio Hernández
 ![Osorio](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%209.32.04%20PM.jpeg)
 
-Ingeniero de sistemas, octavo semestre, tengo 22 años. Entre mis habilidades se destacan la capacidad comunicativa, la proactividad, creatividad y resolución de problemas y conflictos. Manejo básico de programación y de SAP y soy el documentador del equipo más perron del semestre. 
+Ingeniero de sistemas, octavo semestre, tengo 22 años. Entre mis habilidades se destacan la capacidad comunicativa, la pro-actividad, creatividad y resolución de problemas y conflictos. Manejo básico de programación y de SAP y soy el documentador del equipo más perron del semestre. 
 *                                           Sebastian Valderrama Urquijo
 ![Sebastian](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-30%20at%209.26.49%20AM%20(1).jpeg)
 
-
+Soy estudiante de ingeniería de sistemas de la universidad Javeriana muy alegre y carismático. Estoy en octavo semestre, tengo 20 años y considero que tengo mucha motivación para trabajar en este proyecto ambicioso. Tengo buenas habilidades de programación en lenguajes como java, c++ y go. En cuanto al front-end lo estare aprendiendo como preparación de este proyecto. Espero cumplir con el objetivo planteado y satisfacer a nuestro cliente.   
 *                                           Ángela Sofía Moreno Rodríguez
 ![Sofia](https://github.com/ingsw201930/AMSI/blob/master/WhatsApp%20Image%202019-07-28%20at%206.55.12%20PM.jpeg)
 
